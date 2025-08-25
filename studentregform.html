@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student REgistration Form</title>
+</head>
+<body>
+    <FORM>
+    <center>
+        <table style="width: 500px;"  >
+            <caption><h3><center>STUDENT REGISTRATION FORM</center></h3></caption>
+            <tr>
+                <td colspan="2">&nbsp;</td>
+                <td align="right"><input type="image" src="dog.jpg" height="100" width="100px"></td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Full Name</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <input type="text" name="name" required>
+                </td>
+            </tr>
+             <tr>
+                <td>
+                    <label>Course</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <select name="course" multiple>
+                        <option value="CSE">CSE</option>
+                            <option value="CSIT">CSIT</option>
+                                <option value="ECE">ECE</option>
+                                    <option value="AI&DS">AI&DS</option>
+                                     <option value="BIOMED">BIOMED</option>
+                                      <option value="CIVIL">CIVIL</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Phone number</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <input type="numbers" name="phone number" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Password</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <input type="password" name="pwd" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Email</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <input type="email" name="email" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Date of Birth</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <input type="date" name="dob" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Gender</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <fieldset>
+                        <legend>Gender</legend>
+                        <input type="radio" name="gender" value="male">Male <br>
+                        <input type="radio" name="gender" value="female">Female <br>
+                        <input type="radio" name="gender" value="other">Other
+                    </fieldset>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Upload Resume</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <input type="file" name="resume" required>
+                </td>
+          </tr>
+          <tr>
+                <td>
+                    <label>Student Type</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <fieldset>
+                        <legend>Student Type</legend>
+                        <input type="radio" name="type" value="Hosteler">Hosteler <br>
+                        <input type="radio" name="gender" value="Days scholar">Days scholar <br>
+                    
+                    </fieldset>
+                </td>
+            </tr>
+            <tr>
+           <td><label>Hobbies:</label><br></td>
+            <td><b>:</b></td>
+            <td>
+            <fieldset>
+            <input type="checkbox" name="hobbies" value="reading"> Reading<br>
+            <input type="checkbox" name="hobbies" value="music"> Music<br>
+            <input type="checkbox" name="hobbies" value="sports"> Sports<br>
+            <input type="checkbox" name="hobbies" value="drawing"> Drawing<br>
+            </fieldset>
+            </td>
+         </tr>
+
+           <tr >
+                <td><input type="submit" value="SUBMIT">
+                      <input type="reset" value="RESET">
+                </td>
+          </tr>
+        </table>
+    </center>
+    </FORM>
+</html>
